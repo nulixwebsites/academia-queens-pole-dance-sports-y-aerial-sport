@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academia Queens | Pole Dance · Aerial Hoop · Aerial Silk · Guadalajara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter','sans-serif'],
+            serif: ['Cormorant Garamond','serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background:#07050f; color:#ede9f8; -webkit-font-smoothing:antialiased; }
+
+    .img-cover { object-fit:cover; width:100%; height:100%; }
+
+    .grad { background:linear-gradient(135deg,#7c3aed,#be185d); }
+    .grad-text {
+      background:linear-gradient(135deg,#a78bfa,#f472b6);
+      -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;
+    }
+
+    .sticky-wa {
+      position:fixed; bottom:24px; right:24px; z-index:999;
+      background:#25d366; border-radius:50%; width:56px; height:56px;
+      display:flex; align-items:center; justify-content:center;
+      box-shadow:0 4px 24px rgba(37,211,102,.45); transition:transform .2s;
+    }
+    .sticky-wa:hover { transform:scale(1.1); }
+
+    /* Discipline cards */
+    .disc-card { position:relative; overflow:hidden; }
+    .disc-card img { transition:transform .7s ease; }
+    .disc-card:hover img { transform:scale(1.06); }
+    .disc-overlay {
+      position:absolute; inset:0;
+      background:linear-gradient(to top,rgba(7,5,15,.97) 0%,rgba(7,5,15,.55) 55%,rgba(7,5,15,.15) 100%);
+    }
+
+    ::selection { background:#7c3aed; color:#fff; }
+  </style>
+</head>
+<body>
+
+  <a href="https://wa.me/34667762942" target="_blank" class="sticky-wa" aria-label="WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="white">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.563 4.14 1.542 5.873L0 24l6.302-1.518A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.8 9.8 0 01-5.032-1.388l-.36-.214-3.742.9.948-3.643-.235-.374A9.777 9.777 0 012.182 12C2.182 6.58 6.58 2.182 12 2.182S21.818 6.58 21.818 12 17.42 21.818 12 21.818z"/>
+    </svg>
+  </a>
+
+  <!-- NAV -->
+  <nav class="fixed w-full z-40 bg-[#07050f]/80 backdrop-blur-md border-b border-white/5">
+    <div class="max-w-6xl mx-auto px-6 flex items-center justify-between h-16">
+      <a href="#" class="font-serif text-xl text-white tracking-wide">Academia <em>Queens</em></a>
+      <div class="hidden md:flex gap-10 text-xs tracking-[.18em] text-gray-400 uppercase">
+        <a href="#disciplinas" class="hover:text-white transition-colors">Disciplinas</a>
+        <a href="#horarios"    class="hover:text-white transition-colors">Horarios</a>
+        <a href="#ubicacion"   class="hover:text-white transition-colors">Ubicación</a>
+      </div>
+      <a href="https://wa.me/34667762942" target="_blank"
+         class="hidden md:inline-block text-xs font-semibold px-6 py-2.5 uppercase tracking-wider text-white grad hover:opacity-90 transition-opacity">
+        Clase de prueba
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="relative h-screen min-h-[640px] flex items-center justify-center overflow-hidden">
+    <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=1800&auto=format&fit=crop&q=85"
+         alt="Artes aéreas" class="absolute inset-0 img-cover">
+    <div class="absolute inset-0" style="background:linear-gradient(160deg,rgba(7,5,15,.75) 0%,rgba(44,10,70,.55) 50%,rgba(7,5,15,.8) 100%)"></div>
+
+    <div class="relative z-10 text-center px-6 max-w-4xl">
+      <p class="text-xs tracking-[.4em] text-purple-300 uppercase mb-6">Av. de Barcelona, 30 · Guadalajara</p>
+      <h1 class="font-serif text-white leading-none mb-6" style="font-size:clamp(4rem,12vw,9rem); font-weight:400; letter-spacing:-0.02em">
+        Academia<br><em class="grad-text">Queens</em>
+      </h1>
+      <p class="text-gray-300 text-lg max-w-md mx-auto mb-10 leading-relaxed font-light">
+        Pole Dance · Aerial Hoop · Aerial Silk<br>Para todas las edades y todos los niveles.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="https://wa.me/34667762942" target="_blank"
+           class="grad text-white font-semibold px-10 py-4 uppercase text-sm tracking-wider hover:opacity-90 transition-opacity">
+          Reservar primera clase gratis
+        </a>
+        <a href="#disciplinas"
+           class="border border-white/30 text-white px-10 py-4 uppercase text-sm tracking-wider hover:border-white/70 transition-colors">
+          Ver disciplinas
+        </a>
+      </div>
+    </div>
+
+    <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex items-center gap-3 text-sm text-gray-400">
+      <span class="text-yellow-400 text-base">★★★★★</span>
+      <span>4.7 · 60 reseñas en Google</span>
+    </div>
+  </section>
+
+  <!-- DISCIPLINAS -->
+  <section id="disciplinas">
+    <div class="max-w-6xl mx-auto px-6 py-16 flex items-center gap-6">
+      <div class="h-px flex-1 bg-white/10"></div>
+      <p class="text-xs tracking-[.35em] text-gray-500 uppercase whitespace-nowrap">Tres disciplinas. Un espacio.</p>
+      <div class="h-px flex-1 bg-white/10"></div>
+    </div>
+
+    <div class="grid md:grid-cols-3">
+
+      <!-- Pole Dance -->
+      <div class="disc-card h-[560px]">
+        <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=800&auto=format&fit=crop&q=80"
+             alt="Pole Dance" class="absolute inset-0 img-cover">
+        <div class="disc-overlay"></div>
+        <div class="absolute inset-0 flex flex-col justify-end p-8">
+          <p class="text-xs tracking-[.3em] text-purple-300 uppercase mb-3">Fuerza · Técnica · Arte</p>
+          <h3 class="font-serif text-white mb-4 leading-none" style="font-size:3.2rem; font-weight:400">
+            Pole<br><em>Dance</em>
+          </h3>
+          <p class="text-sm text-gray-400 leading-relaxed mb-5 max-w-xs">
+            Desde iniciación hasta coreografía avanzada. Grupos reducidos, progresión clara y una comunidad que te impulsa cada semana.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="text-xs border border-purple-500/40 text-purple-300 px-3 py-1">Iniciación</span>
+            <span class="text-xs border border-purple-500/40 text-purple-300 px-3 py-1">Intermedio</span>
+            <span class="text-xs border border-purple-500/40 text-purple-300 px-3 py-1">Avanzado</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Aerial Hoop -->
+      <div class="disc-card h-[560px]" style="border-left:1px solid rgba(255,255,255,.05); border-right:1px solid rgba(255,255,255,.05)">
+        <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?w=800&auto=format&fit=crop&q=80"
+             alt="Aerial Hoop" class="absolute inset-0 img-cover">
+        <div class="disc-overlay"></div>
+        <div class="absolute inset-0 flex flex-col justify-end p-8">
+          <p class="text-xs tracking-[.3em] text-pink-300 uppercase mb-3">Equilibrio · Elegancia · Control</p>
+          <h3 class="font-serif text-white mb-4 leading-none" style="font-size:3.2rem; font-weight:400">
+            Aerial<br><em>Hoop</em>
+          </h3>
+          <p class="text-sm text-gray-400 leading-relaxed mb-5 max-w-xs">
+            El aro aéreo suspendido. Posiciones estáticas y dinámicas que combinan fuerza de agarre, equilibrio y expresión artística.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="text-xs border border-pink-500/40 text-pink-300 px-3 py-1">Iniciación</span>
+            <span class="text-xs border border-pink-500/40 text-pink-300 px-3 py-1">Intermedio</span>
+            <span class="text-xs border border-pink-500/40 text-pink-300 px-3 py-1">Dúo</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Aerial Silk -->
+      <div class="disc-card h-[560px]">
+        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&auto=format&fit=crop&q=80"
+             alt="Aerial Silk" class="absolute inset-0 img-cover">
+        <div class="disc-overlay"></div>
+        <div class="absolute inset-0 flex flex-col justify-end p-8">
+          <p class="text-xs tracking-[.3em] text-violet-300 uppercase mb-3">Flexibilidad · Caídas · Envoltura</p>
+          <h3 class="font-serif text-white mb-4 leading-none" style="font-size:3.2rem; font-weight:400">
+            Aerial<br><em>Silk</em>
+          </h3>
+          <p class="text-sm text-gray-400 leading-relaxed mb-5 max-w-xs">
+            Telas aéreas para escalar, envolverse y caer con control. La disciplina más visual del circo contemporáneo, al alcance de todas.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="text-xs border border-violet-500/40 text-violet-300 px-3 py-1">Iniciación</span>
+            <span class="text-xs border border-violet-500/40 text-violet-300 px-3 py-1">Intermedio</span>
+            <span class="text-xs border border-violet-500/40 text-violet-300 px-3 py-1">Coreografía</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="py-16 px-6 border-y border-white/5" style="background:#0e0b1a">
+    <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+      <div>
+        <p class="font-serif text-5xl text-white italic">4.7</p>
+        <p class="text-xs text-gray-500 uppercase tracking-widest mt-2">Valoración Google</p>
+      </div>
+      <div>
+        <p class="font-serif text-5xl text-white italic">60+</p>
+        <p class="text-xs text-gray-500 uppercase tracking-widest mt-2">Alumnas activas</p>
+      </div>
+      <div>
+        <p class="font-serif text-5xl text-white italic">3</p>
+        <p class="text-xs text-gray-500 uppercase tracking-widest mt-2">Disciplinas aéreas</p>
+      </div>
+      <div>
+        <p class="font-serif text-5xl italic grad-text">0€</p>
+        <p class="text-xs text-gray-500 uppercase tracking-widest mt-2">Primera clase</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARA TODAS -->
+  <section class="grid md:grid-cols-2 min-h-[520px]">
+    <div class="relative overflow-hidden min-h-[360px]">
+      <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=900&auto=format&fit=crop&q=80"
+           alt="Entrenamiento" class="absolute inset-0 img-cover">
+      <div class="absolute inset-0" style="background:linear-gradient(to right,transparent 50%,rgba(14,11,26,.95) 100%)"></div>
+    </div>
+    <div class="flex items-center px-10 md:px-16 py-16" style="background:#0e0b1a">
+      <div>
+        <p class="text-xs tracking-[.35em] text-purple-300 uppercase mb-5">Para todas</p>
+        <h2 class="font-serif text-white mb-6 leading-tight" style="font-size:clamp(2.5rem,5vw,4rem); font-weight:400">
+          No importa<br>de dónde<br><em>empiezas</em>
+        </h2>
+        <p class="text-gray-400 text-sm leading-relaxed mb-5 max-w-sm">
+          En Queens no pedimos experiencia previa ni un nivel físico concreto. La mayoría de nuestras alumnas empezaron desde cero. Lo único que necesitas es ganas de probar.
+        </p>
+        <p class="text-gray-400 text-sm leading-relaxed mb-10 max-w-sm">
+          Grupos reducidos para garantizar atención personalizada. Tú marcas el ritmo.
+        </p>
+        <a href="https://wa.me/34667762942" target="_blank"
+           class="inline-block grad text-white font-semibold px-8 py-3.5 uppercase text-xs tracking-wider hover:opacity-90 transition-opacity">
+          Apuntarse ahora
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HORARIOS -->
+  <section id="horarios" class="py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="mb-14">
+        <p class="text-xs tracking-[.35em] text-purple-300 uppercase mb-3">Disponibilidad semanal</p>
+        <h2 class="font-serif text-5xl text-white italic" style="font-weight:400">Horarios</h2>
+        <p class="text-gray-500 text-sm mt-3">Plazas y horarios exactos por WhatsApp.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+
+        <div class="border border-white/10 p-6 hover:border-purple-500/40 transition-colors" style="background:#0e0b1a">
+          <p class="font-serif text-2xl text-white italic mb-1">Pole Dance</p>
+          <p class="text-xs text-purple-300 uppercase tracking-widest mb-4">Iniciación</p>
+          <p class="text-xs text-gray-500 mb-1">Lunes y Miércoles</p>
+          <p class="text-sm text-gray-400">Tarde · Grupos reducidos</p>
+        </div>
+
+        <div class="border border-white/10 p-6 hover:border-purple-500/40 transition-colors" style="background:#0e0b1a">
+          <p class="font-serif text-2xl text-white italic mb-1">Pole Dance</p>
+          <p class="text-xs text-purple-300 uppercase tracking-widest mb-4">Intermedio · Avanzado</p>
+          <p class="text-xs text-gray-500 mb-1">Martes y Jueves</p>
+          <p class="text-sm text-gray-400">Tarde · Con base previa</p>
+        </div>
+
+        <div class="border border-white/10 p-6 hover:border-pink-500/40 transition-colors" style="background:#0e0b1a">
+          <p class="font-serif text-2xl text-white italic mb-1">Aerial Hoop</p>
+          <p class="text-xs text-pink-300 uppercase tracking-widest mb-4">Todos los niveles</p>
+          <p class="text-xs text-gray-500 mb-1">Martes y Viernes</p>
+          <p class="text-sm text-gray-400">Mañana y tarde</p>
+        </div>
+
+        <div class="border border-white/10 p-6 hover:border-violet-500/40 transition-colors" style="background:#0e0b1a">
+          <p class="font-serif text-2xl text-white italic mb-1">Aerial Silk</p>
+          <p class="text-xs text-violet-300 uppercase tracking-widest mb-4">Todos los niveles</p>
+          <p class="text-xs text-gray-500 mb-1">Miércoles y Sábado</p>
+          <p class="text-sm text-gray-400">Mañana y tarde</p>
+        </div>
+
+        <div class="border border-white/10 p-6 hover:border-white/20 transition-colors" style="background:#0e0b1a">
+          <p class="font-serif text-2xl text-white italic mb-1">Stretching</p>
+          <p class="text-xs text-gray-400 uppercase tracking-widest mb-4">Clase complementaria</p>
+          <p class="text-xs text-gray-500 mb-1">Lunes y Jueves</p>
+          <p class="text-sm text-gray-400">Mañana · Flexibilidad y core</p>
+        </div>
+
+        <div class="grad p-6 flex flex-col justify-between">
+          <p class="font-serif text-2xl text-white italic">Reserva tu plaza</p>
+          <div>
+            <p class="text-white/75 text-sm mb-5 mt-3">Consulta plazas disponibles directamente por WhatsApp.</p>
+            <a href="https://wa.me/34667762942" target="_blank"
+               class="inline-block bg-white text-black font-semibold px-6 py-2.5 text-xs uppercase tracking-wider hover:bg-gray-100 transition-colors">
+              Escribir ahora
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="grad py-24 px-6 text-center">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-serif text-white mb-4 leading-tight" style="font-size:clamp(2.5rem,6vw,4.5rem); font-weight:400; font-style:italic">
+        Primera clase, gratis.
+      </h2>
+      <p class="text-white/80 text-base mb-10 max-w-sm mx-auto">
+        Sin compromisos. Ven a probar y decide con calma qué disciplina te llama.
+      </p>
+      <a href="https://wa.me/34667762942" target="_blank"
+         class="inline-block bg-white text-black font-semibold px-12 py-4 uppercase text-sm tracking-wider hover:bg-gray-100 transition-colors">
+        Reservar ahora por WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- UBICACIÓN -->
+  <section id="ubicacion" class="py-24 px-6" style="background:#0e0b1a">
+    <div class="max-w-6xl mx-auto">
+      <div class="mb-12">
+        <p class="text-xs tracking-[.35em] text-purple-300 uppercase mb-3">Encuéntranos</p>
+        <h2 class="font-serif text-5xl text-white italic" style="font-weight:400">Ubicación</h2>
+      </div>
+      <div class="grid md:grid-cols-2 gap-12 items-start">
+        <div class="space-y-8">
+          <div>
+            <p class="text-xs text-gray-600 uppercase tracking-widest mb-2">Dirección</p>
+            <p class="text-white text-lg">Av. de Barcelona, 30</p>
+            <p class="text-gray-400">19005 Guadalajara</p>
+          </div>
+          <div>
+            <p class="text-xs text-gray-600 uppercase tracking-widest mb-2">Teléfono</p>
+            <a href="tel:+34667762942" class="text-white text-lg hover:text-purple-300 transition-colors">+34 667 762 942</a>
+          </div>
+          <div>
+            <p class="text-xs text-gray-600 uppercase tracking-widest mb-2">Valoración</p>
+            <div class="flex items-center gap-2">
+              <span class="text-yellow-400">★★★★★</span>
+              <span class="text-white">4.7</span>
+              <span class="text-gray-500 text-sm">· 60 reseñas en Google</span>
+            </div>
+          </div>
+          <a href="https://wa.me/34667762942" target="_blank"
+             class="block grad text-white font-semibold py-3.5 text-center uppercase text-sm tracking-wider hover:opacity-90 transition-opacity">
+            Escribir por WhatsApp
+          </a>
+        </div>
+        <div class="h-80 overflow-hidden border border-white/10">
+          <iframe src="https://www.google.com/maps?q=40.6369617,-3.1560551&output=embed"
+                  width="100%" height="100%" style="border:0" allowfullscreen loading="lazy"
+                  title="Academia Queens Guadalajara"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#07050f] border-t border-white/5 py-12 px-6">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <p class="font-serif text-2xl text-white">Academia <em>Queens</em></p>
+        <p class="text-xs text-gray-600 mt-1">Pole Dance · Aerial Hoop · Aerial Silk · Guadalajara</p>
+      </div>
+      <div class="flex gap-8 text-xs text-gray-500 uppercase tracking-wider">
+        <a href="tel:+34667762942" class="hover:text-white transition-colors">+34 667 762 942</a>
+        <a href="https://wa.me/34667762942" target="_blank" class="hover:text-white transition-colors">WhatsApp</a>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto mt-8 pt-6 border-t border-white/5">
+      <p class="text-xs text-gray-700 text-center">© 2025 Academia Queens · Diseño web por Nulix</p>
+    </div>
+  </footer>
+
+</body>
+</html>
